@@ -8,13 +8,15 @@
 
 > What engineering students in Canada need beyond the degree: free courses, P.Eng licensing, co-op, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 4 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 6 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
 - [Study for Free](#study-for-free)
 - [Exams & Licensing](#exams--licensing)
 - [Internships & Co-ops](#internships--co-ops)
+- [Research Programs](#research-programs)
+- [Scholarships & Funding](#scholarships--funding)
 
 ## Study for Free
 
@@ -46,6 +48,27 @@
 - [Student Work Placement Program](https://www.canada.ca/en/employment-social-development/services/student-work-placements-stem-business.html) - Work placements for post-secondary students through sector partners; for citizens, PRs and protected persons.
 - [Mitacs Business Strategy Internship](https://www.mitacs.ca/our-programs/business-strategy-internship/) - Four- to six-month innovation project internship with a partner organization; minimum stipend $10,000.
 - [International Youth Internship Program (IYIP)](https://www.international.gc.ca/world-monde/study_work_travel-etude_travail_voyage/youth_internship-stages_jeunes.aspx?lang=eng) - Funded 1 to 9 month development internships abroad for citizens and PRs aged 18 to 30 facing job barriers.
+
+## Research Programs
+
+- [NSERC Undergraduate Student Research Awards (USRA)](https://nserc-crsng.canada.ca/en/funding-opportunity/undergraduate-student-research-awards) - Award of $6,000 plus a host contribution for 14 to 16 weeks of full-time research; apply via your university.
+- [Mitacs Accelerate](https://www.mitacs.ca/our-programs/accelerate/) - Research internships with companies or non-profits, funded at $15,000 per four- or six-month unit.
+- [Mitacs Globalink Research Award](https://www.mitacs.ca/our-programs/globalink-research-award/) - Funds senior undergraduates and graduate students for 12 to 24 week research projects in another country.
+- [TRIUMF Undergraduate Program](https://triumf.ca/people/undergraduate-program/) - Co-op, summer and internship roles at Canada's particle accelerator centre; about 100 co-op students a year.
+- [Research Affiliate Program](https://www.canada.ca/en/public-service-commission/jobs/services/recruitment/students/research-affiliate-program.html) - Part-time federal research jobs for students whose program requires research, applied for on GC Jobs.
+- [Mila Research Master's and PhD](https://mila.quebec/en/prospective-students/research-masters-and-phd) - AI research degrees through Mila's partner universities and schools, starting with a supervision request.
+- [AI4Good Lab](https://www.ai4goodlab.com/) - Seven-week summer machine learning program for women and gender-diverse people across Canada.
+
+## Scholarships & Funding
+
+- [Schulich Leader Scholarships](https://schulichleaders.com/) - Entrance scholarships for 100 high school graduates a year in STEM; engineering awards are worth $120,000.
+- [Loran Scholars](https://loranscholar.ca/) - Undergraduate award with a $12,000 yearly stipend, tuition waiver at partner universities and funded summers.
+- [Engineers Canada Scholarships](https://engineerscanada.ca/awards-and-honours/scholarships) - Three national scholarships, including eight $4,000 awards for students in accredited engineering programs.
+- [NSERC Canada Graduate Research Scholarship (Master's)](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-masters-program) - Award of $27,000 for 12 months of master's study in the natural sciences or engineering.
+- [NSERC Canada Graduate Research Scholarship (Doctoral)](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program) - Award of $40,000 a year for 3 years; up to 15% of awards are open to international doctoral students.
+- [Canada Student Grants and Loans](https://www.canada.ca/en/services/benefits/education/student-aid/grants-loans.html) - Federal grants you do not repay, plus loans, for post-secondary study; apply via your province or territory.
+- [Indspire Building Brighter Futures](https://indspire.ca/programs/students/bursaries-scholarships/) - Bursaries and scholarships for First Nations, Inuit and Métis students in post-secondary education.
+- [Vector Scholarship in AI](https://vectorinstitute.ai/research-talent/students/scholarships/) - Entrance scholarship for AI master's students at Ontario universities.
 
 ## Contributing
 
