@@ -8,7 +8,7 @@
 
 > What engineering students in Canada need beyond the degree: free courses, P.Eng licensing, co-op, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 6 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 10 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -17,6 +17,7 @@
 - [Internships & Co-ops](#internships--co-ops)
 - [Research Programs](#research-programs)
 - [Scholarships & Funding](#scholarships--funding)
+- [Competitions](#competitions)
 
 ## Study for Free
 
@@ -69,6 +70,14 @@
 - [Canada Student Grants and Loans](https://www.canada.ca/en/services/benefits/education/student-aid/grants-loans.html) - Federal grants you do not repay, plus loans, for post-secondary study; apply via your province or territory.
 - [Indspire Building Brighter Futures](https://indspire.ca/programs/students/bursaries-scholarships/) - Bursaries and scholarships for First Nations, Inuit and Métis students in post-secondary education.
 - [Vector Scholarship in AI](https://vectorinstitute.ai/research-talent/students/scholarships/) - Entrance scholarship for AI master's students at Ontario universities.
+
+## Competitions
+
+- [Canadian Engineering Competition (CEC)](https://cfes-fceg.ca/services/conferences) - National CFES contest in eight categories, from design to debate, for students who qualify at regional rounds.
+- [Launch Canada Challenge](https://www.launchcanada.org/) - National rocketry challenge where post-secondary teams design, build and launch high-powered rockets.
+- [Canadian International Rover Challenge (CIRC)](https://circ.cstag.ca/) - Rover contest for post-secondary teams simulating an early planetary colony; the 2027 event is in Alberta.
+- [AEAC Student UAS Competition](https://www.aerialevolution.ca/2027-student-competition/) - Annual drone contest for student teams; the 18th edition is set for Medicine Hat, Alberta, in May 2027.
+- [Hack the North](https://hackthenorth.com/) - Large 36-hour hackathon in Canada with building, mentorship and resources for participants.
 
 ## Contributing
 
