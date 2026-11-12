@@ -8,7 +8,7 @@
 
 > What engineering students in Canada need beyond the degree: free courses, P.Eng licensing, co-op, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 10 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 12 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -18,6 +18,7 @@
 - [Research Programs](#research-programs)
 - [Scholarships & Funding](#scholarships--funding)
 - [Competitions](#competitions)
+- [Professional Bodies](#professional-bodies)
 
 ## Study for Free
 
@@ -78,6 +79,19 @@
 - [Canadian International Rover Challenge (CIRC)](https://circ.cstag.ca/) - Rover contest for post-secondary teams simulating an early planetary colony; the 2027 event is in Alberta.
 - [AEAC Student UAS Competition](https://www.aerialevolution.ca/2027-student-competition/) - Annual drone contest for student teams; the 18th edition is set for Medicine Hat, Alberta, in May 2027.
 - [Hack the North](https://hackthenorth.com/) - Large 36-hour hackathon in Canada with building, mentorship and resources for participants.
+
+## Professional Bodies
+
+- [Engineers Canada](https://engineerscanada.ca/) - National body supporting the 12 engineering regulators; accredits programs and sets national guidelines.
+- [Canadian Society for Mechanical Engineering (CSME)](https://csme-scgm.ca/) - Society connecting mechanical engineering students, academics and industry, with a student hub and awards.
+- [Canadian Society for Civil Engineering (CSCE)](https://csce.ca/) - National society for civil engineers, with technical talks, a foundation and an annual conference.
+- [IEEE Canada](https://ieeecanada.org/) - IEEE Region 7, with sections across Canada, conferences, awards and volunteer roles for members.
+- [Engineering Institute of Canada (EIC)](https://eic-ici.ca/) - Federation of Canadian engineering societies founded in 1887; you take part by joining a member society.
+- [Canadian Society for Chemical Engineering (CSChE)](https://www.cheminst.ca/about/about-csche/) - Chemical engineering society within the Chemical Institute of Canada, with student membership and conferences.
+- [Canadian Aeronautics and Space Institute (CASI)](https://www.casi.ca/) - Institute for Canadian aerospace and space professionals, with student awards, branches and conferences.
+- [Canadian Institute of Mining, Metallurgy and Petroleum (CIM)](https://www.cim.org/) - Technical society for mining, metallurgy and petroleum, with resources, standards, events and publications.
+- [Ontario Society of Professional Engineers (OSPE)](https://ospe.on.ca/) - Professional association and voice of Ontario's engineering community, with benefits for students.
+- [Canadian Academy of Engineering (CAE)](https://cae-acg.ca/) - National institution through which distinguished engineers give strategic advice on issues facing Canada.
 
 ## Contributing
 
