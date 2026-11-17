@@ -8,7 +8,7 @@
 
 > What engineering students in Canada need beyond the degree: free courses, P.Eng licensing, co-op, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 15 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 17 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -19,6 +19,7 @@
 - [Scholarships & Funding](#scholarships--funding)
 - [Competitions](#competitions)
 - [Professional Bodies](#professional-bodies)
+- [Jobs & Careers](#jobs--careers)
 
 ## Study for Free
 
@@ -92,6 +93,13 @@
 - [Canadian Institute of Mining, Metallurgy and Petroleum (CIM)](https://www.cim.org/) - Technical society for mining, metallurgy and petroleum, with resources, standards, events and publications.
 - [Ontario Society of Professional Engineers (OSPE)](https://ospe.on.ca/) - Professional association and voice of Ontario's engineering community, with benefits for students.
 - [Canadian Academy of Engineering (CAE)](https://cae-acg.ca/) - National institution through which distinguished engineers give strategic advice on issues facing Canada.
+
+## Jobs & Careers
+
+- [Job Bank](https://www.jobbank.gc.ca/home) - Government job board with job search, labour market trends, email alerts and Job Match.
+- [Job Bank for Youth](https://www.jobbank.gc.ca/youth) - Jobs, employment resources and career advice for young Canadians, including Canada Summer Jobs roles.
+- [Federal Public Service Jobs for Graduates](https://www.canada.ca/en/public-service-commission/jobs/services/recruitment/graduates.html) - Government of Canada recruitment for new and recent college and university graduates.
+- [Outcome Campus Connect](https://outcomecampusconnect.ca/) - Job board for post-secondary students with co-op, internship, summer, full-time and research roles.
 
 ## Contributing
 
