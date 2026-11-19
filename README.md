@@ -8,7 +8,7 @@
 
 > What engineering students in Canada need beyond the degree: free courses, P.Eng licensing, co-op, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 17 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 19 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
