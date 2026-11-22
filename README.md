@@ -8,7 +8,7 @@
 
 > What engineering students in Canada need beyond the degree: free courses, P.Eng licensing, co-op, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 19 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 22 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -20,6 +20,7 @@
 - [Competitions](#competitions)
 - [Professional Bodies](#professional-bodies)
 - [Jobs & Careers](#jobs--careers)
+- [Communities & Channels](#communities--channels)
 
 ## Study for Free
 
@@ -100,6 +101,14 @@
 - [Job Bank for Youth](https://www.jobbank.gc.ca/youth) - Jobs, employment resources and career advice for young Canadians, including Canada Summer Jobs roles.
 - [Federal Public Service Jobs for Graduates](https://www.canada.ca/en/public-service-commission/jobs/services/recruitment/graduates.html) - Government of Canada recruitment for new and recent college and university graduates.
 - [Outcome Campus Connect](https://outcomecampusconnect.ca/) - Job board for post-secondary students with co-op, internship, summer, full-time and research roles.
+
+## Communities & Channels
+
+- [Canadian Federation of Engineering Students (CFES)](https://cfes-fceg.ca/) - National federation representing over 80,000 engineering students, with conferences and advocacy.
+- [Engineers Without Borders Canada Chapters](https://www.ewb.ca/en/chapters/) - Over 1,000 members in university and professional chapters, plus a systems change certification for students.
+- [Society for Canadian Women in Science and Technology (SCWIST)](https://scwist.ca/) - National non-profit advancing equity and inclusion in STEM, with youth programs and membership.
+- [Let's Talk Science Volunteering](https://letstalkscience.ca/volunteer/become-a-volunteer) - Outreach volunteering for post-secondary STEM students that inspires children and youth across Canada.
+- [Black Engineers of Canada](https://www.blackengineers.ca/) - Member network with volunteering, news, events and a job board for Black engineers and their allies.
 
 ## Contributing
 
