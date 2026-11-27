@@ -8,7 +8,7 @@
 
 > What engineering students in Canada need beyond the degree: free courses, P.Eng licensing, co-op, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 25 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 27 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 <p align="center"><img src="media/roadmap.png" width="75%" alt="What to learn in the AI era for every engineering branch"></p>
 
@@ -23,6 +23,7 @@
 - [Professional Bodies](#professional-bodies)
 - [Jobs & Careers](#jobs--careers)
 - [Communities & Channels](#communities--channels)
+- [For International Students](#for-international-students)
 
 ## Study for Free
 
@@ -111,6 +112,18 @@
 - [Society for Canadian Women in Science and Technology (SCWIST)](https://scwist.ca/) - National non-profit advancing equity and inclusion in STEM, with youth programs and membership.
 - [Let's Talk Science Volunteering](https://letstalkscience.ca/volunteer/become-a-volunteer) - Outreach volunteering for post-secondary STEM students that inspires children and youth across Canada.
 - [Black Engineers of Canada](https://www.blackengineers.ca/) - Member network with volunteering, news, events and a job board for Black engineers and their allies.
+
+## For International Students
+
+- [EduCanada](https://www.educanada.ca/index.aspx?lang=eng) - Official Government of Canada source on studying in Canada: schools, study costs, permits and scholarships.
+- [EduCanada International Scholarships](https://www.educanada.ca/scholarships-bourses/index.aspx?lang=eng) - Search tool for scholarships for international students in Canada and for Canadians studying abroad.
+- [Study Permit](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html) - Permit most foreign nationals need to study at a designated learning institution; apply before you travel.
+- [Work Off Campus as an International Student](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html) - Rules for working while studying: up to 24 hours a week in term and unlimited hours in scheduled breaks.
+- [Work in a Student Work Placement](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/intern.html) - Since April 2026, post-secondary students need no co-op permit for placements their program requires.
+- [Post-Graduation Work Permit (PGWP)](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation.html) - Work permit after graduation, valid for up to 3 years after a program of 2 years or more.
+- [Express Entry](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html) - Online system for skilled worker permanent residence, including the Canadian Experience Class.
+- [Information for Internationally Trained Engineers](https://engineerscanada.ca/become-an-engineer/for-internationally-trained-engineers) - Licensure, education and immigration information for engineers who studied outside Canada.
+- [Mitacs Globalink Research Internship](https://www.mitacs.ca/our-programs/globalink-research-internship-students/) - Twelve-week research internships at Canadian universities for undergraduates from partner countries.
 
 ## Contributing
 
