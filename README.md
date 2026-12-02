@@ -28,6 +28,7 @@
 - [Jobs & Careers](#jobs--careers)
 - [Communities & Channels](#communities--channels)
 - [For International Students](#for-international-students)
+- [Related](#related)
 
 ## Study for Free
 
@@ -128,6 +129,13 @@
 - [Express Entry](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html) - Online system for skilled worker permanent residence, including the Canadian Experience Class.
 - [Information for Internationally Trained Engineers](https://engineerscanada.ca/become-an-engineer/for-internationally-trained-engineers) - Licensure, education and immigration information for engineers who studied outside Canada.
 - [Mitacs Globalink Research Internship](https://www.mitacs.ca/our-programs/globalink-research-internship-students/) - Twelve-week research internships at Canadian universities for undergraduates from partner countries.
+
+## Related
+
+- [Awesome Latest](https://github.com/n10l/awesome-latest#readme) - What's trending in tech right now.
+- [Awesome Investing Careers](https://github.com/n10l/awesome-investing-careers#readme) - How to break into VC, private equity, hedge funds and public markets.
+- [Awesome Venture Capital](https://github.com/n10l/awesome-venture-capital#readme) - VC firms, accelerators and their application deadlines.
+- [Awesome Startup Credits](https://github.com/n10l/awesome-startup-credits#readme) - Free credits and perks for startups.
 
 ## Contributing
 
